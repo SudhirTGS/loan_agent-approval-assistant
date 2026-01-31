@@ -1,0 +1,950 @@
+{
+  "UDAXI3321V": {
+    "cibil_score": 508,
+    "annual_income": 600000,
+    "employment_status": "Student",
+    "existing_loans": [],
+    "total_outstanding": 0,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 2,
+    "home_owner": true,
+    "last_loan_application_date": "2023-10-24"
+  },
+  "XRCSN0013H": {
+    "cibil_score": 796,
+    "annual_income": 300000,
+    "employment_status": "Salaried",
+    "existing_loans": [
+      {
+        "loan_type": "Gold Loan",
+        "original_amount": 150000,
+        "outstanding_balance": 100173,
+        "monthly_installment": 2500,
+        "status": "active",
+        "lender": "Fintech Y"
+      },
+      {
+        "loan_type": "Education Loan",
+        "original_amount": 50000,
+        "outstanding_balance": 0,
+        "monthly_installment": 833,
+        "status": "active",
+        "lender": "Bank A"
+      },
+      {
+        "loan_type": "Credit Card",
+        "original_amount": 150000,
+        "outstanding_balance": 74805,
+        "monthly_installment": 2500,
+        "status": "active",
+        "lender": "NBFC X"
+      }
+    ],
+    "total_outstanding": 174978,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 3,
+    "home_owner": false,
+    "last_loan_application_date": "2024-06-12"
+  },
+  "QTARG8637S": {
+    "cibil_score": 549,
+    "annual_income": 800000,
+    "employment_status": "Student",
+    "existing_loans": [],
+    "total_outstanding": 0,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 1,
+    "home_owner": false,
+    "last_loan_application_date": "2024-05-06"
+  },
+  "IZAYZ2654E": {
+    "cibil_score": 439,
+    "annual_income": 500000,
+    "employment_status": "Salaried",
+    "existing_loans": [],
+    "total_outstanding": 0,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 6,
+    "home_owner": false,
+    "last_loan_application_date": "2024-10-25"
+  },
+  "GYKDC6155T": {
+    "cibil_score": 819,
+    "annual_income": 600000,
+    "employment_status": "Salaried",
+    "existing_loans": [],
+    "total_outstanding": 0,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 2,
+    "home_owner": false,
+    "last_loan_application_date": "2024-02-23"
+  },
+  "IZBXO8161R": {
+    "cibil_score": 801,
+    "annual_income": 500000,
+    "employment_status": "Self-Employed",
+    "existing_loans": [
+      {
+        "loan_type": "Education Loan",
+        "original_amount": 300000,
+        "outstanding_balance": 109785,
+        "monthly_installment": 5000,
+        "status": "active",
+        "lender": "NBFC X"
+      }
+    ],
+    "total_outstanding": 109785,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 6,
+    "home_owner": true,
+    "last_loan_application_date": "2023-10-25"
+  },
+  "JUTLS3103Y": {
+    "cibil_score": 544,
+    "annual_income": 1200000,
+    "employment_status": "Retired",
+    "existing_loans": [],
+    "total_outstanding": 0,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 6,
+    "home_owner": true,
+    "last_loan_application_date": "2024-11-17"
+  },
+  "JCHDM4752L": {
+    "cibil_score": 784,
+    "annual_income": 2000000,
+    "employment_status": "Retired",
+    "existing_loans": [],
+    "total_outstanding": 0,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 5,
+    "home_owner": false,
+    "last_loan_application_date": "2023-12-11"
+  },
+  "LGVIW1928X": {
+    "cibil_score": 455,
+    "annual_income": 800000,
+    "employment_status": "Salaried",
+    "existing_loans": [],
+    "total_outstanding": 0,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 4,
+    "home_owner": true,
+    "last_loan_application_date": "2025-06-28"
+  },
+  "HFOMI8350H": {
+    "cibil_score": 750,
+    "annual_income": 300000,
+    "employment_status": "Student",
+    "existing_loans": [
+      {
+        "loan_type": "Home Loan",
+        "original_amount": 5000000,
+        "outstanding_balance": 0,
+        "monthly_installment": 83333,
+        "status": "active",
+        "lender": "NBFC X"
+      },
+      {
+        "loan_type": "Personal Loan",
+        "original_amount": 1500000,
+        "outstanding_balance": 0,
+        "monthly_installment": 25000,
+        "status": "closed",
+        "lender": "Fintech Y"
+      },
+      {
+        "loan_type": "Education Loan",
+        "original_amount": 300000,
+        "outstanding_balance": 180431,
+        "monthly_installment": 5000,
+        "status": "closed",
+        "lender": "Bank A"
+      }
+    ],
+    "total_outstanding": 180431,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 4,
+    "home_owner": true,
+    "last_loan_application_date": "2024-01-01"
+  },
+  "BZKMI1395G": {
+    "cibil_score": 594,
+    "annual_income": 450000,
+    "employment_status": "Contract",
+    "existing_loans": [],
+    "total_outstanding": 0,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 0,
+    "home_owner": false,
+    "last_loan_application_date": "2023-10-19"
+  },
+  "UPMUO2423X": {
+    "cibil_score": 402,
+    "annual_income": 800000,
+    "employment_status": "Self-Employed",
+    "existing_loans": [
+      {
+        "loan_type": "Home Loan",
+        "original_amount": 50000,
+        "outstanding_balance": 0,
+        "monthly_installment": 833,
+        "status": "active",
+        "lender": "NBFC X"
+      }
+    ],
+    "total_outstanding": 0,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 3,
+    "home_owner": true,
+    "last_loan_application_date": "2024-04-13"
+  },
+  "RRIXS6965H": {
+    "cibil_score": 721,
+    "annual_income": 1200000,
+    "employment_status": "Contract",
+    "existing_loans": [
+      {
+        "loan_type": "Auto Loan",
+        "original_amount": 150000,
+        "outstanding_balance": 24476,
+        "monthly_installment": 2500,
+        "status": "closed",
+        "lender": "Bank B"
+      },
+      {
+        "loan_type": "Education Loan",
+        "original_amount": 1500000,
+        "outstanding_balance": 321741,
+        "monthly_installment": 25000,
+        "status": "closed",
+        "lender": "Cooperative Bank"
+      }
+    ],
+    "total_outstanding": 346217,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 2,
+    "home_owner": false,
+    "last_loan_application_date": "2023-07-08"
+  },
+  "EQPCY0122Z": {
+    "cibil_score": 776,
+    "annual_income": 600000,
+    "employment_status": "Contract",
+    "existing_loans": [
+      {
+        "loan_type": "Home Loan",
+        "original_amount": 600000,
+        "outstanding_balance": 513713,
+        "monthly_installment": 10000,
+        "status": "closed",
+        "lender": "Cooperative Bank"
+      }
+    ],
+    "total_outstanding": 513713,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 5,
+    "home_owner": true,
+    "last_loan_application_date": "2023-05-27"
+  },
+  "VNTCM6978I": {
+    "cibil_score": 609,
+    "annual_income": 450000,
+    "employment_status": "Retired",
+    "existing_loans": [
+      {
+        "loan_type": "Home Loan",
+        "original_amount": 150000,
+        "outstanding_balance": 60763,
+        "monthly_installment": 2500,
+        "status": "active",
+        "lender": "NBFC X"
+      },
+      {
+        "loan_type": "Home Loan",
+        "original_amount": 5000000,
+        "outstanding_balance": 0,
+        "monthly_installment": 83333,
+        "status": "active",
+        "lender": "Bank A"
+      }
+    ],
+    "total_outstanding": 60763,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 4,
+    "home_owner": false,
+    "last_loan_application_date": "2023-06-09"
+  },
+  "RAVXD8451J": {
+    "cibil_score": 593,
+    "annual_income": 500000,
+    "employment_status": "Self-Employed",
+    "existing_loans": [
+      {
+        "loan_type": "Personal Loan",
+        "original_amount": 150000,
+        "outstanding_balance": 91394,
+        "monthly_installment": 2500,
+        "status": "closed",
+        "lender": "Bank B"
+      }
+    ],
+    "total_outstanding": 91394,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 5,
+    "home_owner": true,
+    "last_loan_application_date": "2024-01-05"
+  },
+  "NFOAX4828D": {
+    "cibil_score": 340,
+    "annual_income": 600000,
+    "employment_status": "Retired",
+    "existing_loans": [],
+    "total_outstanding": 0,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 2,
+    "home_owner": false,
+    "last_loan_application_date": "2025-07-08"
+  },
+  "UJUQT3252R": {
+    "cibil_score": 602,
+    "annual_income": 600000,
+    "employment_status": "Contract",
+    "existing_loans": [
+      {
+        "loan_type": "Auto Loan",
+        "original_amount": 150000,
+        "outstanding_balance": 109381,
+        "monthly_installment": 2500,
+        "status": "active",
+        "lender": "NBFC X"
+      }
+    ],
+    "total_outstanding": 109381,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 6,
+    "home_owner": true,
+    "last_loan_application_date": "2023-06-17"
+  },
+  "YQATK7015Z": {
+    "cibil_score": 793,
+    "annual_income": 500000,
+    "employment_status": "Unemployed",
+    "existing_loans": [
+      {
+        "loan_type": "Personal Loan",
+        "original_amount": 50000,
+        "outstanding_balance": 0,
+        "monthly_installment": 833,
+        "status": "active",
+        "lender": "Bank B"
+      }
+    ],
+    "total_outstanding": 0,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 6,
+    "home_owner": false,
+    "last_loan_application_date": "2023-11-18"
+  },
+  "JHBHS1171Y": {
+    "cibil_score": 706,
+    "annual_income": 500000,
+    "employment_status": "Student",
+    "existing_loans": [],
+    "total_outstanding": 0,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 6,
+    "home_owner": true,
+    "last_loan_application_date": "2025-01-11"
+  },
+  "RYEEV7824Q": {
+    "cibil_score": 849,
+    "annual_income": 300000,
+    "employment_status": "Retired",
+    "existing_loans": [],
+    "total_outstanding": 0,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 5,
+    "home_owner": false,
+    "last_loan_application_date": "2024-02-18"
+  },
+  "TNGRY3465O": {
+    "cibil_score": 690,
+    "annual_income": 500000,
+    "employment_status": "Contract",
+    "existing_loans": [
+      {
+        "loan_type": "Home Loan",
+        "original_amount": 5000000,
+        "outstanding_balance": 0,
+        "monthly_installment": 83333,
+        "status": "closed",
+        "lender": "Fintech Y"
+      },
+      {
+        "loan_type": "Personal Loan",
+        "original_amount": 1500000,
+        "outstanding_balance": 0,
+        "monthly_installment": 25000,
+        "status": "closed",
+        "lender": "Cooperative Bank"
+      },
+      {
+        "loan_type": "Credit Card",
+        "original_amount": 300000,
+        "outstanding_balance": 0,
+        "monthly_installment": 5000,
+        "status": "active",
+        "lender": "Bank A"
+      }
+    ],
+    "total_outstanding": 0,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 2,
+    "home_owner": false,
+    "last_loan_application_date": "2025-06-12"
+  },
+  "QODHH1509R": {
+    "cibil_score": 399,
+    "annual_income": 450000,
+    "employment_status": "Student",
+    "existing_loans": [],
+    "total_outstanding": 0,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 3,
+    "home_owner": true,
+    "last_loan_application_date": "2023-09-09"
+  },
+  "HSHAC0310K": {
+    "cibil_score": 853,
+    "annual_income": 800000,
+    "employment_status": "Student",
+    "existing_loans": [
+      {
+        "loan_type": "Auto Loan",
+        "original_amount": 600000,
+        "outstanding_balance": 374362,
+        "monthly_installment": 10000,
+        "status": "closed",
+        "lender": "NBFC X"
+      }
+    ],
+    "total_outstanding": 374362,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 0,
+    "home_owner": false,
+    "last_loan_application_date": "2025-02-28"
+  },
+  "CQHIV7382X": {
+    "cibil_score": 754,
+    "annual_income": 800000,
+    "employment_status": "Self-Employed",
+    "existing_loans": [
+      {
+        "loan_type": "Home Loan",
+        "original_amount": 5000000,
+        "outstanding_balance": 1969339,
+        "monthly_installment": 83333,
+        "status": "active",
+        "lender": "NBFC X"
+      },
+      {
+        "loan_type": "Auto Loan",
+        "original_amount": 50000,
+        "outstanding_balance": 42960,
+        "monthly_installment": 833,
+        "status": "active",
+        "lender": "Bank B"
+      }
+    ],
+    "total_outstanding": 2012299,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 5,
+    "home_owner": false,
+    "last_loan_application_date": "2025-09-17"
+  },
+  "SSPHZ7631D": {
+    "cibil_score": 351,
+    "annual_income": 500000,
+    "employment_status": "Unemployed",
+    "existing_loans": [],
+    "total_outstanding": 0,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 1,
+    "home_owner": false,
+    "last_loan_application_date": "2025-03-12"
+  },
+  "VNLNN7010M": {
+    "cibil_score": 370,
+    "annual_income": 500000,
+    "employment_status": "Student",
+    "existing_loans": [],
+    "total_outstanding": 0,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 1,
+    "home_owner": false,
+    "last_loan_application_date": "2025-02-12"
+  },
+  "XKZDH3387E": {
+    "cibil_score": 636,
+    "annual_income": 500000,
+    "employment_status": "Self-Employed",
+    "existing_loans": [
+      {
+        "loan_type": "Gold Loan",
+        "original_amount": 50000,
+        "outstanding_balance": 0,
+        "monthly_installment": 833,
+        "status": "default",
+        "lender": "Bank B"
+      },
+      {
+        "loan_type": "Home Loan",
+        "original_amount": 5000000,
+        "outstanding_balance": 0,
+        "monthly_installment": 83333,
+        "status": "active",
+        "lender": "Bank B"
+      }
+    ],
+    "total_outstanding": 0,
+    "loan_default_flag": true,
+    "red_alert": true,
+    "number_of_credit_inquiries_last_6_months": 4,
+    "home_owner": true,
+    "last_loan_application_date": "2025-04-13"
+  },
+  "NFIOH1781B": {
+    "cibil_score": 571,
+    "annual_income": 300000,
+    "employment_status": "Self-Employed",
+    "existing_loans": [
+      {
+        "loan_type": "Gold Loan",
+        "original_amount": 50000,
+        "outstanding_balance": 34826,
+        "monthly_installment": 833,
+        "status": "active",
+        "lender": "NBFC X"
+      }
+    ],
+    "total_outstanding": 34826,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 4,
+    "home_owner": false,
+    "last_loan_application_date": "2024-07-03"
+  },
+  "URACY3267P": {
+    "cibil_score": 815,
+    "annual_income": 450000,
+    "employment_status": "Student",
+    "existing_loans": [],
+    "total_outstanding": 0,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 6,
+    "home_owner": false,
+    "last_loan_application_date": "2023-12-04"
+  },
+  "GMBFM0647J": {
+    "cibil_score": 833,
+    "annual_income": 600000,
+    "employment_status": "Retired",
+    "existing_loans": [
+      {
+        "loan_type": "Home Loan",
+        "original_amount": 50000,
+        "outstanding_balance": 44943,
+        "monthly_installment": 833,
+        "status": "active",
+        "lender": "Bank A"
+      }
+    ],
+    "total_outstanding": 44943,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 3,
+    "home_owner": false,
+    "last_loan_application_date": "2024-07-11"
+  },
+  "NWXZR7234G": {
+    "cibil_score": 375,
+    "annual_income": 300000,
+    "employment_status": "Unemployed",
+    "existing_loans": [
+      {
+        "loan_type": "Home Loan",
+        "original_amount": 150000,
+        "outstanding_balance": 48001,
+        "monthly_installment": 2500,
+        "status": "active",
+        "lender": "Fintech Y"
+      }
+    ],
+    "total_outstanding": 48001,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 4,
+    "home_owner": true,
+    "last_loan_application_date": "2024-05-09"
+  },
+  "BSXRB5009P": {
+    "cibil_score": 740,
+    "annual_income": 300000,
+    "employment_status": "Contract",
+    "existing_loans": [],
+    "total_outstanding": 0,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 5,
+    "home_owner": false,
+    "last_loan_application_date": "2023-08-13"
+  },
+  "QQFBQ1219C": {
+    "cibil_score": 864,
+    "annual_income": 2000000,
+    "employment_status": "Self-Employed",
+    "existing_loans": [
+      {
+        "loan_type": "Auto Loan",
+        "original_amount": 600000,
+        "outstanding_balance": 222687,
+        "monthly_installment": 10000,
+        "status": "active",
+        "lender": "Bank A"
+      }
+    ],
+    "total_outstanding": 222687,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 2,
+    "home_owner": true,
+    "last_loan_application_date": "2023-11-27"
+  },
+  "VHMDS3990T": {
+    "cibil_score": 561,
+    "annual_income": 600000,
+    "employment_status": "Self-Employed",
+    "existing_loans": [
+      {
+        "loan_type": "Education Loan",
+        "original_amount": 50000,
+        "outstanding_balance": 0,
+        "monthly_installment": 833,
+        "status": "active",
+        "lender": "Bank A"
+      }
+    ],
+    "total_outstanding": 0,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 5,
+    "home_owner": false,
+    "last_loan_application_date": "2023-06-30"
+  },
+  "CNVSS8543V": {
+    "cibil_score": 433,
+    "annual_income": 1200000,
+    "employment_status": "Salaried",
+    "existing_loans": [
+      {
+        "loan_type": "Gold Loan",
+        "original_amount": 1500000,
+        "outstanding_balance": 0,
+        "monthly_installment": 25000,
+        "status": "active",
+        "lender": "Cooperative Bank"
+      }
+    ],
+    "total_outstanding": 0,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 6,
+    "home_owner": false,
+    "last_loan_application_date": "2025-08-17"
+  },
+  "WKHIM2475Y": {
+    "cibil_score": 594,
+    "annual_income": 1200000,
+    "employment_status": "Unemployed",
+    "existing_loans": [],
+    "total_outstanding": 0,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 4,
+    "home_owner": false,
+    "last_loan_application_date": "2025-05-03"
+  },
+  "CAOTS1183Q": {
+    "cibil_score": 793,
+    "annual_income": 450000,
+    "employment_status": "Salaried",
+    "existing_loans": [],
+    "total_outstanding": 0,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 4,
+    "home_owner": true,
+    "last_loan_application_date": "2023-08-20"
+  },
+  "IELCH5427R": {
+    "cibil_score": 585,
+    "annual_income": 1200000,
+    "employment_status": "Self-Employed",
+    "existing_loans": [
+      {
+        "loan_type": "Business Loan",
+        "original_amount": 1500000,
+        "outstanding_balance": 0,
+        "monthly_installment": 25000,
+        "status": "closed",
+        "lender": "NBFC X"
+      },
+      {
+        "loan_type": "Home Loan",
+        "original_amount": 150000,
+        "outstanding_balance": 47792,
+        "monthly_installment": 2500,
+        "status": "default",
+        "lender": "Bank B"
+      }
+    ],
+    "total_outstanding": 47792,
+    "loan_default_flag": true,
+    "red_alert": true,
+    "number_of_credit_inquiries_last_6_months": 6,
+    "home_owner": true,
+    "last_loan_application_date": "2023-12-05"
+  },
+  "WJTZU8084V": {
+    "cibil_score": 710,
+    "annual_income": 300000,
+    "employment_status": "Self-Employed",
+    "existing_loans": [
+      {
+        "loan_type": "Home Loan",
+        "original_amount": 50000,
+        "outstanding_balance": 0,
+        "monthly_installment": 833,
+        "status": "active",
+        "lender": "Cooperative Bank"
+      }
+    ],
+    "total_outstanding": 0,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 2,
+    "home_owner": true,
+    "last_loan_application_date": "2024-11-23"
+  },
+  "DEIDD8244T": {
+    "cibil_score": 632,
+    "annual_income": 500000,
+    "employment_status": "Student",
+    "existing_loans": [
+      {
+        "loan_type": "Home Loan",
+        "original_amount": 150000,
+        "outstanding_balance": 0,
+        "monthly_installment": 2500,
+        "status": "closed",
+        "lender": "NBFC X"
+      }
+    ],
+    "total_outstanding": 0,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 3,
+    "home_owner": false,
+    "last_loan_application_date": "2024-05-29"
+  },
+  "GWKGV4874B": {
+    "cibil_score": 752,
+    "annual_income": 800000,
+    "employment_status": "Unemployed",
+    "existing_loans": [],
+    "total_outstanding": 0,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 4,
+    "home_owner": true,
+    "last_loan_application_date": "2024-07-25"
+  },
+  "CUNIB0524F": {
+    "cibil_score": 413,
+    "annual_income": 600000,
+    "employment_status": "Contract",
+    "existing_loans": [
+      {
+        "loan_type": "Education Loan",
+        "original_amount": 1500000,
+        "outstanding_balance": 0,
+        "monthly_installment": 25000,
+        "status": "active",
+        "lender": "Fintech Y"
+      }
+    ],
+    "total_outstanding": 0,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 0,
+    "home_owner": true,
+    "last_loan_application_date": "2024-12-04"
+  },
+  "XORWN8011W": {
+    "cibil_score": 516,
+    "annual_income": 500000,
+    "employment_status": "Self-Employed",
+    "existing_loans": [
+      {
+        "loan_type": "Personal Loan",
+        "original_amount": 300000,
+        "outstanding_balance": 58796,
+        "monthly_installment": 5000,
+        "status": "closed",
+        "lender": "Bank B"
+      },
+      {
+        "loan_type": "Auto Loan",
+        "original_amount": 600000,
+        "outstanding_balance": 0,
+        "monthly_installment": 10000,
+        "status": "active",
+        "lender": "NBFC X"
+      }
+    ],
+    "total_outstanding": 58796,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 0,
+    "home_owner": true,
+    "last_loan_application_date": "2023-09-10"
+  },
+  "ERBLS8262B": {
+    "cibil_score": 343,
+    "annual_income": 800000,
+    "employment_status": "Salaried",
+    "existing_loans": [
+      {
+        "loan_type": "Home Loan",
+        "original_amount": 300000,
+        "outstanding_balance": 168182,
+        "monthly_installment": 5000,
+        "status": "closed",
+        "lender": "Cooperative Bank"
+      }
+    ],
+    "total_outstanding": 168182,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 2,
+    "home_owner": true,
+    "last_loan_application_date": "2025-09-17"
+  },
+  "JLZBL3315Y": {
+    "cibil_score": 632,
+    "annual_income": 450000,
+    "employment_status": "Student",
+    "existing_loans": [
+      {
+        "loan_type": "Credit Card",
+        "original_amount": 300000,
+        "outstanding_balance": 0,
+        "monthly_installment": 5000,
+        "status": "active",
+        "lender": "Fintech Y"
+      }
+    ],
+    "total_outstanding": 0,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 3,
+    "home_owner": false,
+    "last_loan_application_date": "2024-08-29"
+  },
+  "RNTXE3226A": {
+    "cibil_score": 617,
+    "annual_income": 2000000,
+    "employment_status": "Unemployed",
+    "existing_loans": [],
+    "total_outstanding": 0,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 6,
+    "home_owner": true,
+    "last_loan_application_date": "2024-05-04"
+  },
+  "FXKZN3421M": {
+    "cibil_score": 416,
+    "annual_income": 1200000,
+    "employment_status": "Student",
+    "existing_loans": [],
+    "total_outstanding": 0,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 6,
+    "home_owner": true,
+    "last_loan_application_date": "2023-09-25"
+  },
+  "BPHGO5433A": {
+    "cibil_score": 451,
+    "annual_income": 450000,
+    "employment_status": "Salaried",
+    "existing_loans": [],
+    "total_outstanding": 0,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 1,
+    "home_owner": true,
+    "last_loan_application_date": "2025-05-05"
+  },
+  "VGMKI1458M": {
+    "cibil_score": 377,
+    "annual_income": 450000,
+    "employment_status": "Contract",
+    "existing_loans": [
+      {
+        "loan_type": "Business Loan",
+        "original_amount": 1500000,
+        "outstanding_balance": 1061852,
+        "monthly_installment": 25000,
+        "status": "closed",
+        "lender": "Fintech Y"
+      }
+    ],
+    "total_outstanding": 1061852,
+    "loan_default_flag": false,
+    "red_alert": false,
+    "number_of_credit_inquiries_last_6_months": 5,
+    "home_owner": false,
+    "last_loan_application_date": "2024-01-08"
+  }
+}
